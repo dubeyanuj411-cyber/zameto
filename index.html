@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zomato</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon"
+        href="data:image/png;base64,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">
+</head>
+
+<body>
+    <header>
+        <div class="image-container">
+            <img src="img.png" alt="img 1">
+        </div>
+        <div class="sepration"></div>
+        <div class="packages">
+
+
+
+
+        </div>
+        <section class="image-section">
+            <div class="image-cart">
+                <div class="title">
+                    <img src="img.png3.avif" alt="img3">
+                    <p>get the app now to start odering</p>
+                    <p>your favorite dishes!</p>
+                </div>
+
+                <div class="title">
+                    <img src="img.png4.avif" alt="img 4">
+                    <p>chose form 1000 product</p>
+                    <p>get them delivered in minutes </p>
+
+
+
+                </div>
+
+                <div class="title">
+                    <img src="img.png5.avif" alt="img 5">
+                    <p>the best of movie and </p>
+                    <p>everythig your love</p>
+
+                </div>
+
+            </div>
+
+        </section>
+        <div class="sepration"></div>
+        <section class="sec-1">
+            <div class="box">
+                <div class="white">
+                    <p>the oven classic</p>
+                </div>
+                <img src="img.6.avif" alt="img 6">
+
+
+            </div>
+            <div class="box">
+                <div class="white">
+                    <p>the cake company</p>
+                </div>
+                <img src="img.7.avif" alt="img 7">
+
+
+            </div>
+            <div class="box">
+                <div class="white">
+                    <p>chandrakala sweets</p>
+                </div>
+
+                <img src="img.8.avif" alt="img ">
+
+
+            </div>
+
+
+        </section>
+        <div class="sepration"></div>
+        <section class="middle">
+            <div class="sec-2">
+                <h2>colloection</h2>
+            </div>
+            <h6>explore curated lists of top restaurants,cafes,pubs,and bars in delhi ncr based on trends </h6>
+            <span>all colloection in delhi ncr&nbsp,<i class="fas fa-caret-right"></i></span>
+        </section>
+        <div class="sec-3">
+            <div class="box-1">
+                <div><span>newly opened <br>17 place</span><i class="fas fa-caret-right"></i></div>
+                <img src="img.9.jpg" alt="img 9">
+            </div>
+            <div class="box-1">
+                <div><span>trending this week<br>37 place</span><i class="fas fa-caret-right"></i></div>
+                <img src="img.10.webp" alt="img 10">
+            </div>
+            <div class="box-1">
+                <div><span>best of delhi ncr <br>137 place</span><i class="fas fa-caret-right"></i></div>
+                <img src="img.11.jpg" alt="img 11">
+            </div>
+        </div>
+
+
+        <div class="sepration"></div>
+        <h1>popular localities in and around delhi ncr</h1>
+        <div class="sec-4">
+
+            <div class="box-2">
+                <div><span>Agra Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Ahmedabad Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Ajmer Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Alappuzha Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Allahabad Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Amravati Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Bhubaneswar Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Chennai Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Coimbatore Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Cuttack Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Darjeeling Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Dehradun Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+            <div class="box-2">
+                <div><span>Delhi NCR Restaurants</span><i class="fas fa-chevran-right"></i></div>
+            </div>
+        </div>
+        <section class="sec-5">
+            <div class="flex contact">
+                <img src="img.12.avif" alt="">
+                <div class="address">
+                    <h2>get the zomato ap</h2>
+                    <p>we will send you a link,open it your phone to download the app</p>
+                    <div class="flex radio">
+                        <div>
+                            <input type="radio" name="fill" id="email" checked>
+                            <label for="email">email</label>
+                        </div>
+                        <div>
+                            <input type="radio" name="fill" id="phone">
+                            <label for="phone">phone</label>
+                        </div>
+                    </div>
+                    <div class="fill email">
+                        <input class="input" type="test">
+                        <label for="" class="place">email</label>
+                        <button>share app link</button>
+                    </div>
+                    <p class="download">download app from</p>
+                    <div class="flex app">
+                        <img src="img.13.avif" alt="">
+                        <img src="img.14.avif" alt="">
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <nav class="nav">
+            <div class="container container-nav">
+
+                <div class="logo-container">
+                    <p>GET THE App</p>
+                </div>
+                <ul>
+                    <li><a href=""></a>investor relations</li>
+                    <li><a href="">add restaurant</a></li>
+                    <li><a href=""></a>log in</li>
+                    <li><a href=""></a>sing up</li>
+                </ul>
+
+            </div>
+
+
+
+        </nav>
+        <div class="header-body">
+            <h1>zomato</h1>
+            <p>Find the best restaurants, </p>
+
+
+        </div>
+
+    </header>
+    <section class="end">
+        <div class="sec-6">
+            <h1>exolore other options for you here </h1>
+            <h4>popular cuisines near me</h4>
+            <div>
+                <a href="#">bakery foods near me</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">beverages food near me</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">biryani food near me</a>
+                <i class="fas fa-circle"></i>
+
+                <a href="#">ice cream food near me</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">beverages food near me</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">casual food near me</a>
+                <i class="fas fa-circle"></i>
+
+                <a href="#">kiosks near me </a>
+                <i class="fas fa-circle"></i>
+                <a href="#">beverages food near me</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">dhabas food near me</a>
+                <i class="fas fa-circle"></i>
+
+
+                <a href="#">cafes near me</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">beverages food near me</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">cocktail bar near me</a>
+                <i class="fas fa-circle"></i>
+
+
+                <a href="#">foods courts</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">beverages food near me</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">sweets shop near me</a>
+                <i class="fas fa-circle"></i>
+
+                <a href="#">fine dining near me</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">beverages food near me</a>
+                <i class="fas fa-circle"></i>
+                <a href="#">pubs near me</a>
+                <i class="fas fa-circle"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-7">
+        <div class="bakery">
+            <h4>popular restaurant typ es near me</h4>
+
+            <a href="#"> bakery near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#">beverages food near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#"> cafes near me</a>
+
+            <a href="#"> bakery near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#">beverages food near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#"> cafes near me</a>
+
+            <a href="#"> bakery near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#">beverages food near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#"> cafes near me</a>
+
+            <a href="#"> bakery near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#">beverages food near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#"> cafes near me</a>
+
+            <a href="#"> bakery near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#">beverages food near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#"> cafes near me</a>
+
+            <a href="#"> bakery near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#">beverages food near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#"> cafes near me</a>
+
+            <a href="#"> bakery near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#">beverages food near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#"> cafes near me</a>
+
+            <a href="#"> bakery near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#">beverages food near me</a>
+            <i class="fas fa-circle"></i>
+            <a href="#"> cafes near me</a>
+        </div>
+    </section>
+    <section class="sec-8">
+        <div class="restaurant">
+            <h4>Top Restaurant Chains</h4>
+            <div class="end-colum">
+                <a href="#">bikanerwala</a>
+                <a href="#">domino,s</a>
+                <a href="#">pizza hut</a>
+                <a href="#">burger king</a>
+                <a href="#">biryani blues</a>
+                <a href="#">dunkin dounts</a>
+                <a href="#">sagar ratna</a>
+                <a href="#">btw</a>
+                <a href="#">faasos</a>
+                <a href="#">moti mahel</a>
+                <a href="#">haldiram,s</a>
+                <a href="#">subway</a>
+                <a href="#">burger king</a>
+                <a href="#">pizza</a>
+                <a href="#">sweets </a>
+                <a href="#">cafes</a>
+                <a href="#">ice cream</a>
+                <a href="#">cake</a>
+            </div>
+
+        </div>
+
+
+    </section>
+    <footer class="z-footer">
+        <div class="z-container">
+
+            <div class="z-top">
+                <h1 class="z-logo">zomato</h1>
+            </div>
+
+            <div class="z-grid">
+
+                <div class="z-col">
+                    <h4>ABOUT ZOMATO</h4>
+                    <a href="#">Who We Are</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <div class="z-col">
+                    <h4>FOR RESTAURANTS</h4>
+                    <a href="#">Partner With Us</a>
+                    <a href="#">Apps For You</a>
+                </div>
+
+                <div class="z-col">
+                    <h4>LEARN MORE</h4>
+                    <a href="#">Privacy</a>
+                    <a href="#">Security</a>
+                    <a href="#">Terms</a>
+                    <a href="#">conditions</a>
+                    <a href="#">contact us</a>
+                </div>
+
+                <div class="z-col">
+                    <h4>SOCIAL LINKS</h4>
+                    <div class="z-social">
+                        
+                        
+                
+                        
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="z-bottom">
+                <p>© 2025 Zomato™ Clone. All rights reserved.</p>
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>
